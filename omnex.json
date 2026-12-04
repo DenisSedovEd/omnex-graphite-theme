@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "type": "theme",
+  "name": "Ubuntu",
+  "description": "Тёмная тема в цветах приложения «Файлы» Ubuntu. Графитовый фон, серая боковая панель и холодные серо-синие акценты.",
+  "version": "1.0.0",
+  "base": "dark",
+  "colors": {
+    "bg": "#1D1D20",
+    "side": "#393939",
+    "surface": "#333335",
+    "surface2": "#4D4D4D",
+    "line": "#575757",
+    "fg": "#F3F3F3",
+    "muted": "#C6C6C9",
+    "faint": "#BEBEC2",
+    "accent": "#B3BFD4",
+    "accent-hi": "#C6D0E1",
+    "on-accent": "#1D1D20"
+  }
+}
